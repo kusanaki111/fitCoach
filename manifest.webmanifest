@@ -1,0 +1,10 @@
+{
+  "name": "MyFit Coach",
+  "short_name": "MyFit Coach",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#071522",
+  "theme_color": "#071522",
+  "description": "Personal workout companion",
+  "icons": []
+}
